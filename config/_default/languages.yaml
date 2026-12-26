@@ -1,22 +1,18 @@
-# Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://docs.hugoblox.com/reference/language/
-
-# Default language
 en:
   locale: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
-
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  locale: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+  label: English
+  weight: 1
+zh:
+  locale: zh-Hans
+  label: 中文
+  weight: 2
+  title: 杨睿轩
+  params:
+    hugoblox:
+      identity:
+        name: 杨睿轩
+        description: 杨睿轩，西安交通大学数学与统计学院本科生，研究方向包括模型效率、多模态大语言模型、后训练与推理、人工智能能力评测。
+      seo:
+        title: 杨睿轩
+      locale:
+        date_format: 2006年1月2日

@@ -1,6 +1,22 @@
 /* Small content adaptations; typography, colors, and layout come from Hugo Blox. */
 html { scroll-behavior: smooth; }
 section[id], article[id], #publications { scroll-margin-top: 6rem; }
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  padding: .375rem .625rem;
+  font-size: .875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  border-radius: .5rem;
+}
+.language-switch:hover, .language-switch:focus-visible {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+html:lang(zh) .bio-text, html:lang(zh) .paper-card p { line-height: 1.8; }
+html:lang(zh) #news table td:first-child { padding-inline-end: 1rem; }
 .paper-authors { overflow-wrap: anywhere; }
 .paper-authors strong { color: var(--color-gray-900); font-weight: 700; }
 .dark .paper-authors strong { color: var(--color-gray-100); }
@@ -36,6 +52,10 @@ section[id], article[id], #publications { scroll-margin-top: 6rem; }
 @media (max-width: 639px) {
   .paper-card > .p-8 { padding: 1.5rem; }
   #news table th:first-child, #news table td:first-child { min-width: 6rem; }
+}
+@media (max-width: 359px) {
+  #site-header .navbar-brand { font-size: 1rem; }
+  .language-switch { padding-inline: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

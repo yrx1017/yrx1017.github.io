@@ -1,0 +1,52 @@
+name:
+  display: 杨睿轩
+  given: 睿轩
+  family: 杨
+role: 本科生
+bio: |
+  我是**杨睿轩**，就读于[西安交通大学](https://www.xjtu.edu.cn/)[数学与统计学院](https://math.xjtu.edu.cn/)。我关注**模型效率**、多模态大语言模型（MLLMs），以及模型的后训练与推理。
+
+  目前，我在[上海交通大学](https://www.sjtu.edu.cn/)的[张宇伦老师课题组](https://yulunzhang.com/)和[西湖大学](https://www.westlake.edu.cn/)[王欢老师](https://huanwang.tech/)的 [ENCODE 实验室](https://westlake-encode-lab.github.io/)开展访问研究。
+collaboration: |
+  **我正在寻找科研交流和实习机会，欢迎联系。**
+
+  邮箱 [**ruixuanyang1113@gmail.com**](mailto:ruixuanyang1113@gmail.com)
+affiliations:
+- name: 西安交通大学
+  url: https://www.xjtu.edu.cn/
+links:
+- icon: at-symbol
+  url: mailto:ruixuanyang1113@gmail.com
+  label: 个人邮箱 ruixuanyang1113@gmail.com
+- icon: hero/envelope
+  url: mailto:yangruixuan@stu.xjtu.edu.cn
+  label: 学校邮箱 yangruixuan@stu.xjtu.edu.cn
+- icon: academicons/google-scholar
+  url: https://scholar.google.com/citations?hl=zh-CN&user=vfkTQcwAAAAJ
+  label: 谷歌学术
+- icon: brands/github
+  url: https://github.com/yrx1017
+  label: GitHub
+interests:
+- 多模态大语言模型
+- 模型效率
+- 后训练与推理
+- 人工智能能力评测
+education:
+- degree: 理学学士（在读）
+  institution: 西安交通大学
+  summary: 数学与统计学院
+experience:
+- role: 访问学生
+  org: 上海交通大学
+  start: '2026-07-01'
+  summary: 在[张宇伦老师课题组](https://yulunzhang.com/)开展研究。
+- role: 访问学生
+  org: 西湖大学
+  start: '2026-04-01'
+  summary: 在 [ENCODE 实验室](https://westlake-encode-lab.github.io/)开展研究，导师为[王欢老师](https://huanwang.tech/)。
+- role: 访问学生
+  org: 西安交通大学
+  start: '2025-10-01'
+  end: '2026-05-31'
+  summary: 在人工智能与机器人研究所[认知架构课题组](https://xjtuiair-urlab.github.io/portal/)开展研究，由[任鹏举老师](https://faculty.xjtu.edu.cn/pengjuren/)和[赵博然老师](https://gr.xjtu.edu.cn/boranzhao/)指导。

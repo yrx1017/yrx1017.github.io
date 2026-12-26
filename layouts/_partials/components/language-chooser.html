@@ -1,0 +1,15 @@
+{{- range .page.Translations -}}
+  <a class="language-switch" href="{{ .RelPermalink }}"
+     lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}">
+    {{- partial "functions/get_icon" (dict "name" "globe-alt" "attributes" "width=16 height=16 aria-hidden=true") -}}
+    {{ .Language.Label }}
+  </a>
+{{- end -}}
+{{- if .page.IsHome -}}
+  <script>
+    // The homepages use matching section and paper IDs.
+    document.querySelector('.language-switch').addEventListener('click', (event) => {
+      event.currentTarget.hash = window.location.hash;
+    });
+  </script>
+{{- end -}}
