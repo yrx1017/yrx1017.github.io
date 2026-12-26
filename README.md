@@ -1,6 +1,6 @@
 # Ruixuan Yang — Academic Homepage
 
-Personal academic website: https://yrxxxxxxxx1007.github.io/
+Personal academic website: https://yrx1017.github.io/
 
 Built with the original [Hugo Blox Academic CV](https://github.com/HugoBlox/hugo-theme-academic-cv) template, using its biography, publication cards, and experience blocks.
 

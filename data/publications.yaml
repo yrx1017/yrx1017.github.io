@@ -17,7 +17,7 @@ main:
     summary: Recovering multimodal capabilities under extreme visual-token reduction through on-policy self-distillation and a progressive token-budget curriculum.
     page: https://arxiv.org/abs/2609.32353
     pdf: https://arxiv.org/pdf/2609.32353
-    code: https://github.com/Yrxxxxxxxx1007/LT-OPD
+    code: https://github.com/yrx1017/LT-OPD
     image: /publications/lt-opd/featured.png
     image_width: 1200
     image_height: 603

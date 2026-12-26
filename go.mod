@@ -1,4 +1,4 @@
-module github.com/Yrxxxxxxxx1007/Yrxxxxxxxx1007.github.io
+module github.com/yrx1017/yrx1017.github.io
 
 go 1.19
 

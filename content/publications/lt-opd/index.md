@@ -35,7 +35,7 @@ links:
   url: https://arxiv.org/abs/2609.32353
 - type: custom
   name: Code
-  url: https://github.com/Yrxxxxxxxx1007/LT-OPD
+  url: https://github.com/yrx1017/LT-OPD
 image:
   alt_text: LT-OPD framework with a low-token student, a frozen full-token teacher, and a token-budget curriculum
   preview_only: true
@@ -55,4 +55,4 @@ Recovering multimodal capabilities under extreme visual-token reduction through 
 
 **ICLR 2027 · Accepted.**
 
-[Read the paper](https://arxiv.org/abs/2609.32353) · [Download PDF](https://arxiv.org/pdf/2609.32353) · [Code](https://github.com/Yrxxxxxxxx1007/LT-OPD)
+[Read the paper](https://arxiv.org/abs/2609.32353) · [Download PDF](https://arxiv.org/pdf/2609.32353) · [Code](https://github.com/yrx1017/LT-OPD)
